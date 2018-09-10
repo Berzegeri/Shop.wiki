@@ -9,3 +9,4 @@ Amiket használtam:
 <li>Formatting:		*.fxml</li>
 <li>Style:		User.CSS</li>
 
+Részletes dokumentáció a fájlok közt: "Szórakoztatóelektronikai eszközök programozása házi feladat.pdf"
